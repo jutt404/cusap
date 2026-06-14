@@ -1,0 +1,19 @@
+Arrty Trails Customer App v1.1
+
+1. Customer WebView points to https://arrtytrails.site/
+2. App name changed to Arrty Trails.
+3. Package changed to com.arrtytrails.customer so it can install separately from admin app.
+4. versionName 1.1 and versionCode 110.
+5. Receipt print supported through Android PrintManager.
+6. Receipt download supported from receipt pages.
+7. App Error System dialog title replaces website-style error popups.
+8. Pull to refresh enabled.
+9. Server logging added through app_logger.php.
+10. Permissions kept clean: INTERNET and ACCESS_NETWORK_STATE only.
+
+Added in this build:
+- Firebase customer notifications.
+- Customer push token registration.
+- Notification click opens app/link.
+- Copy Code action for coupon notifications.
+- Server endpoint: /customer_push/send_notification.php
